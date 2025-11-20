@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Change from Branch B
+=======
+Change from Branch A
+>>>>>>> feature/conflict-A
